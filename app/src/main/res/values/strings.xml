@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Devbhoomi</string>
+    <string name="tagline_hi">देवभूमि उत्तराखंड — गढ़वाल • कुमाऊँ</string>
+    <string name="tagline_en">Land of the Gods — Garhwal • Kumaon</string>
+    <string name="nav_explore_hi">खोजें</string>
+    <string name="nav_explore_en">Explore</string>
+    <string name="nav_chardham_hi">चार धाम</string>
+    <string name="nav_chardham_en">Char Dham</string>
+    <string name="nav_culture_hi">संस्कृति</string>
+    <string name="nav_culture_en">Culture</string>
+    <string name="nav_saved_hi">सहेजे गए</string>
+    <string name="nav_saved_en">Guide</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_save">Save place</string>
+    <string name="cd_remove_save">Remove saved place</string>
+    <string name="cd_share">Share place</string>
+    <string name="cd_open_maps">Open in Maps</string>
+    <string name="cd_call">Call helpline</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_toggle_language">Switch language</string>
+</resources>
